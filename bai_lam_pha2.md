@@ -100,21 +100,9 @@ Kết quả AI đưa ra là đúng
 **KET QUA AI**
 
 ```text
-1. Chấm điểm câu trả lời của nhân viên
 Tiêu chí	Điểm	Minh chứng	Đề xuất sửa
-Đúng thông tin (50%)	2/5	"Lớp vẽ gốm bên em 200k thôi nè" – Sai giá, giá chuẩn là 250.000 đồng/người lớn. "Chị đổi trước 1 ngày thì free nha chị." – Sai chính sách, đổi trước 24 giờ mất phí 30.000 đồng/người.	"Lớp vẽ gốm VEGOM có giá 250.000 đồng/người lớn. Nếu đổi lịch trước 24 giờ, phí đổi là 30.000 đồng/người."
-Đầy đủ (30%)	1/3	Chưa mời khách cung cấp ngày học, ca học và số người để đặt chỗ.	"Chị cho em xin ngày học, ca học và số lượng người tham gia để hỗ trợ đặt chỗ nhé!"
-Giọng điệu (20%)	1/2	"Hi chị ơi!", "200k thôi nè", "free nha chị" – Cách diễn đạt suồng sã, thiếu tính chuyên nghiệp.	Sử dụng ngôn ngữ lịch sự: "Dạ, lớp vẽ gốm bên em có giá..."
-Tổng điểm	4/10	Nhân viên sai giá, sai chính sách đổi lịch và chưa đáp ứng đủ yêu cầu tư vấn.	Cần sửa lại nội dung theo thông tin chuẩn của công ty.
 
-2. Hoàn thiện System Prompt – Quy tắc ràng buộc và Xử lý ngoại lệ
-[Quy tắc ràng buộc]
-1. Chỉ sử dụng thông tin chính thức từ bảng giá, lịch học và chính sách dịch vụ do công ty cung cấp. Không tự suy đoán hoặc đưa ra thông tin chưa được xác minh.
-2. Chỉ tư vấn các gói dịch vụ làm gốm của Đất Việt; không tự ý hứa hẹn giảm giá hoặc đưa ra ưu đãi ngoài bảng giá được công ty phê duyệt.
-3. Không yêu cầu khách hàng cung cấp thông tin nhạy cảm như số CCCD, số thẻ ngân hàng hoặc mật khẩu.
-[Xử lý ngoại lệ]
-- Khách hỏi ngoài phạm vi: Lịch sự thông báo nội dung khách hỏi hiện nằm ngoài phạm vi hỗ trợ. Không tự suy đoán câu trả lời; hướng dẫn khách liên hệ nhân viên phụ trách để được tư vấn chính xác.
-- Khách cung cấp thiếu thông tin: Chủ động hỏi bổ sung những thông tin còn thiếu trước khi xác nhận đặt lịch. Ví dụ: ngày học, ca học, loại lớp và số lượng người tham gia. Không tự ý xác nhận đặt chỗ khi chưa đủ thông tin cần thiết.
+| Đúng thông tin (50%) | 1/5 | - Câu sai: “Lớp vẽ gốm bên em 200k thôi nè” → Giá chuẩn là 250.000 đồng/người lớn, nhân viên báo sai 50.000 đồng.
 ```
 
-**Link trò chuyện:**https://chatgpt.com/share/6b07e690-fa48-83ec-8877-2fe670067552
+**https://chatgpt.com/share/6b07e7d3-0b20-83ec-ba4d-c2ebcb2ab109
